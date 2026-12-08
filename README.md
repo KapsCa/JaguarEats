@@ -1,0 +1,5 @@
+<!-- kapsca-brand v1 (vendored copy of KapsCa/kapsca-brand; do not edit manually) -->
+<p align="center"><img src="assets/brand/banner.png" alt="KapsCa" width="100%"></p>
+<!-- /kapsca-brand -->
+
+# JaguarEats
